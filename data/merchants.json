@@ -1,0 +1,194 @@
+[
+  {
+    "id": "M_MUELLER",
+    "name": "Café Müller",
+    "category": "cafe",
+    "emoji": "☕",
+    "address": "Marktplatz 4, Stuttgart",
+    "lat": 48.7754,
+    "lon": 9.1822,
+    "distance_meters": 80,
+    "demand": {
+      "demand_gap_score": 0.52,
+      "current_tx_volume": 8,
+      "normal_tx_volume": 17,
+      "status": "quiet",
+      "active_goals": ["FILL_QUIET_HOURS", "PROMOTE_BEVERAGES"]
+    },
+    "rules": {
+      "max_discount_percent": 20,
+      "goal": "Fill the quiet 11:00-14:00 window",
+      "target_product": "fresh cappuccino + warm pastry",
+      "valid_hours": "11:00-14:00",
+      "tone": "cozy"
+    }
+  },
+  {
+    "id": "M_SCHOLL",
+    "name": "Bäckerei Scholl",
+    "category": "bakery",
+    "emoji": "🥐",
+    "address": "Königstraße 21, Stuttgart",
+    "lat": 48.7766,
+    "lon": 9.1815,
+    "distance_meters": 145,
+    "demand": {
+      "demand_gap_score": 0.48,
+      "current_tx_volume": 11,
+      "normal_tx_volume": 21,
+      "status": "quiet",
+      "active_goals": ["CLEAR_FRESH_BATCH", "AFTERNOON_BOOST"]
+    },
+    "rules": {
+      "max_discount_percent": 25,
+      "goal": "Move the 11:30 fresh croissant batch before it ages",
+      "target_product": "warm croissants + filter coffee",
+      "valid_hours": "11:30-15:00",
+      "tone": "warm"
+    }
+  },
+  {
+    "id": "M_SOLE",
+    "name": "Trattoria Sole",
+    "category": "restaurant",
+    "emoji": "🍝",
+    "address": "Calwer Straße 14, Stuttgart",
+    "lat": 48.7771,
+    "lon": 9.1768,
+    "distance_meters": 220,
+    "demand": {
+      "demand_gap_score": 0.18,
+      "current_tx_volume": 23,
+      "normal_tx_volume": 28,
+      "status": "normal",
+      "active_goals": ["LUNCH_SET_MENU"]
+    },
+    "rules": {
+      "max_discount_percent": 12,
+      "goal": "Promote weekday lunch set menu",
+      "target_product": "pasta of the day + espresso",
+      "valid_hours": "11:30-14:30",
+      "tone": "energetic"
+    }
+  },
+  {
+    "id": "M_WITTWER",
+    "name": "Wittwer Buchhandlung",
+    "category": "bookshop",
+    "emoji": "📚",
+    "address": "Schlossplatz 7, Stuttgart",
+    "lat": 48.7785,
+    "lon": 9.1789,
+    "distance_meters": 310,
+    "demand": {
+      "demand_gap_score": 0.55,
+      "current_tx_volume": 4,
+      "normal_tx_volume": 9,
+      "status": "quiet",
+      "active_goals": ["AFTERNOON_BROWSE_BOOST"]
+    },
+    "rules": {
+      "max_discount_percent": 15,
+      "goal": "Drive afternoon browsing footfall",
+      "target_product": "any paperback + reading nook seat",
+      "valid_hours": "13:00-18:00",
+      "tone": "fresh"
+    }
+  },
+  {
+    "id": "M_SPORTSCHECK",
+    "name": "SportScheck",
+    "category": "retail",
+    "emoji": "🎽",
+    "address": "Königstraße 6, Stuttgart",
+    "lat": 48.7741,
+    "lon": 9.1808,
+    "distance_meters": 380,
+    "demand": {
+      "demand_gap_score": 0.05,
+      "current_tx_volume": 32,
+      "normal_tx_volume": 34,
+      "status": "busy",
+      "active_goals": ["WEEKDAY_GEAR_PROMO"]
+    },
+    "rules": {
+      "max_discount_percent": 10,
+      "goal": "Move slower-selling running gear",
+      "target_product": "running socks + windbreaker",
+      "valid_hours": "10:00-19:00",
+      "tone": "energetic"
+    }
+  },
+  {
+    "id": "M_APOTHEKE",
+    "name": "Apotheke am Markt",
+    "category": "pharmacy",
+    "emoji": "💊",
+    "address": "Marktstraße 9, Stuttgart",
+    "lat": 48.7747,
+    "lon": 9.1829,
+    "distance_meters": 95,
+    "demand": {
+      "demand_gap_score": 0.46,
+      "current_tx_volume": 7,
+      "normal_tx_volume": 13,
+      "status": "quiet",
+      "active_goals": ["WELLNESS_QUIET_HOURS"]
+    },
+    "rules": {
+      "max_discount_percent": 18,
+      "goal": "Drive midday wellness traffic",
+      "target_product": "vitamin D + herbal tea",
+      "valid_hours": "10:00-16:00",
+      "tone": "fresh"
+    }
+  },
+  {
+    "id": "M_GELATERIA",
+    "name": "Gelateria Roma",
+    "category": "cafe",
+    "emoji": "🍨",
+    "address": "Bohnenviertel 3, Stuttgart",
+    "lat": 48.7732,
+    "lon": 9.1854,
+    "distance_meters": 450,
+    "demand": {
+      "demand_gap_score": 0.61,
+      "current_tx_volume": 5,
+      "normal_tx_volume": 13,
+      "status": "quiet",
+      "active_goals": ["BEAT_RAINY_DAY_DIP"]
+    },
+    "rules": {
+      "max_discount_percent": 22,
+      "goal": "Recover lost traffic during cool weather",
+      "target_product": "warm dessert + espresso",
+      "valid_hours": "12:00-19:00",
+      "tone": "warm"
+    }
+  },
+  {
+    "id": "M_WILHELMS",
+    "name": "Bistro Wilhelmsplatz",
+    "category": "restaurant",
+    "emoji": "🍲",
+    "address": "Wilhelmsplatz 5, Stuttgart",
+    "lat": 48.7708,
+    "lon": 9.1831,
+    "distance_meters": 520,
+    "demand": {
+      "demand_gap_score": 0.22,
+      "current_tx_volume": 18,
+      "normal_tx_volume": 23,
+      "status": "normal",
+      "active_goals": ["AFTERNOON_DRINKS"]
+    },
+    "rules": {
+      "max_discount_percent": 12,
+      "goal": "Drive afternoon coffee + cake traffic",
+      "target_product": "afternoon coffee + Schwarzwälder cake slice",
+      "valid_hours": "14:00-17:00",
+      "tone": "fresh"
+    }
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "city_name": "Stuttgart",
+  "country": "Germany",
+  "default_lat": 48.7758,
+  "default_lon": 9.1829,
+  "currency_symbol": "€",
+  "weather_cold_threshold_celsius": 15,
+  "demand_gap_trigger_threshold": 0.4,
+  "timezone": "Europe/Berlin",
+  "mock_events": [
+    {
+      "title": "Stuttgart Spring Market (demo)",
+      "start_local": "2026-04-26T14:00:00",
+      "url": "https://www.stuttgart.de"
+    },
+    {
+      "title": "NeckarPark evening event (demo)",
+      "start_local": "2026-04-26T19:30:00",
+      "url": "https://www.stuttgart.de"
+    }
+  ]
+}
